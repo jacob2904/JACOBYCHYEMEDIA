@@ -29,9 +29,9 @@ const MEDIA_KIT: MediaKitData = {
     'Outdoor, travel & adventure reel creator based in Israel — turning landscapes, ' +
     'hidden destinations and aerial storytelling into content that travels far beyond my following.',
   reportingPeriod: '15 Sep–14 Oct 2026',
-  heroFoot: 'Creator-reported, 15 Dec 2026 · Monthly views are approximate and may include repeat views. Audience primarily in Israel, with viewers in the U.S.; core age group: 25–35.',
+  heroFoot: 'Follower count: Instagram Insights, 15 Dec 2026. Monthly views are a creator-reported estimate and may include repeat views. Audience primarily in Israel, with viewers in the U.S.; core age group: 25–35.',
   heroStats: [
-    { value: 53200, label: 'Instagram followers' },
+    { value: 53374, label: 'Instagram followers' },
     { value: 700, suffix: 'K', label: 'Approx. monthly views' },
   ],
 
@@ -123,5 +123,5 @@ const MEDIA_KIT: MediaKitData = {
     instagram: '@jacobychye',
     instagramUrl: 'https://instagram.com/jacobychye',
   },
-  metricsNote: 'Current audience figures: creator-reported 15 Dec 2026. Historical figures: Instagram Insights, 15 Sep–14 Oct 2026.',
+  metricsNote: 'Follower count: Instagram Insights, 15 Dec 2026. Monthly views: creator-reported estimate. Historical figures: Instagram Insights, 15 Sep–14 Oct 2026.',
 };
