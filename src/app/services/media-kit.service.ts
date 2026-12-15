@@ -29,16 +29,14 @@ const MEDIA_KIT: MediaKitData = {
     'Outdoor, travel & adventure reel creator based in Israel — turning landscapes, ' +
     'hidden destinations and aerial storytelling into content that travels far beyond my following.',
   reportingPeriod: '15 Sep–14 Oct 2026',
-  heroFoot: 'Instagram Professional insights · 15 Sep–14 Oct 2026 · verified 15 Oct 2026',
+  heroFoot: 'Creator-reported, 15 Dec 2026 · Monthly views are approximate and may include repeat views. Audience primarily in Israel, with viewers in the U.S.; core age group: 25–35.',
   heroStats: [
-    { value: 52440, label: 'Instagram followers' },
-    { value: 936.5, suffix: 'K', decimals: 1, label: 'Views · Instagram + Facebook' },
-    { value: 465, suffix: 'K', label: 'Estimated viewers · Meta accounts' },
-    { value: 83.1, suffix: 'K', decimals: 1, label: 'Content interactions' },
+    { value: 53200, label: 'Instagram followers' },
+    { value: 700, suffix: 'K', label: 'Approx. monthly views' },
   ],
 
   glanceStats: [
-    { value: 52440, name: 'Instagram followers', note: 'Reported 15 Oct 2026; follower counts may be delayed' },
+    { value: 52440, name: 'Instagram followers at the time', note: 'Historical follower count verified 15 Oct 2026' },
     { value: 936476, name: 'Total views · 30 days', note: '736,369 Instagram + 200,107 Facebook views' },
     { value: 465013, name: 'Viewers', note: 'Estimated Meta accounts that viewed content at least once' },
     { value: 83120, name: 'Content interactions', note: 'Instagram Insights; includes interactions on boosted content' },
@@ -125,5 +123,5 @@ const MEDIA_KIT: MediaKitData = {
     instagram: '@jacobychye',
     instagramUrl: 'https://instagram.com/jacobychye',
   },
-  metricsNote: 'Instagram Professional insights · 15 Sep–14 Oct 2026 · verified 15 Oct 2026',
+  metricsNote: 'Current audience figures: creator-reported 15 Dec 2026. Historical figures: Instagram Insights, 15 Sep–14 Oct 2026.',
 };

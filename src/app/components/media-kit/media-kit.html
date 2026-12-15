@@ -56,7 +56,7 @@
   <!-- AT A GLANCE -->
   <section class="section" id="glance">
     <div class="container">
-      <div class="eyebrow reveal" appReveal>The snapshot · {{ k.reportingPeriod }}</div>
+      <div class="eyebrow reveal" appReveal>Historical snapshot · {{ k.reportingPeriod }}</div>
       <h2 class="section-title reveal" appReveal>A following that punches far above its size.</h2>
       <div class="glance-grid">
         @for (s of k.glanceStats; track s.name; let i = $index) {
@@ -73,7 +73,7 @@
   <!-- REACH & DISCOVERY -->
   <section class="section" id="reach">
     <div class="container">
-      <div class="eyebrow reveal" appReveal>Reach &amp; discovery</div>
+      <div class="eyebrow reveal" appReveal>Reach &amp; discovery · {{ k.reportingPeriod }}</div>
       <h2 class="section-title reveal" appReveal>{{ k.nonFollowerPct.value }}% of my views come from people who<br />don't follow me yet.</h2>
       <p class="section-lead reveal" appReveal>
         My content reaches beyond my existing community, helping <strong>new travellers</strong>
@@ -147,7 +147,7 @@
   <!-- ENGAGEMENT -->
   <section class="section" id="engagement">
     <div class="container">
-      <div class="eyebrow reveal" appReveal>Engagement quality</div>
+      <div class="eyebrow reveal" appReveal>Engagement quality · {{ k.reportingPeriod }}</div>
       <h2 class="section-title reveal" appReveal>An audience that acts.</h2>
 
       <div class="eng-grid">
@@ -203,7 +203,7 @@
   <!-- WHY PARTNER -->
   <section class="section" id="partner">
     <div class="container">
-      <div class="eyebrow reveal" appReveal>Why partner with me</div>
+      <div class="eyebrow reveal" appReveal>Why partner with me · {{ k.reportingPeriod }}</div>
       <h2 class="section-title reveal" appReveal>What a collaboration delivers for your property.</h2>
       <div class="partner-grid">
         @for (w of k.whyCards; track w.title; let i = $index) {
